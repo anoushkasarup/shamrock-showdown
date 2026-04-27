@@ -25,7 +25,7 @@ Give the root URL to your attendees - it should take them to the sign in page. A
 
 (Yes, the regions are renamed based on LA areas because I live here now). 
 
-This is a fun party game to allow youf friend group to determine the gang's ultimate opinion on things - restaurants, songs, celebrities, you name it. My suggestion is pairing this website with a Google form in your Partiful to collect options for the brackets beforehand (whether your friends will fill it out without multiple reminders, I do not know). I hope this inspires you to host your own bracket party next March!
+This is a fun party game to allow your friend group to determine the gang's ultimate opinion on things - restaurants, songs, celebrities, you name it. My suggestion is pairing this website with a Google form in your Partiful to collect options for the brackets beforehand (whether your friends will fill it out without multiple reminders, I do not know). You could also set the minimum number of required voters to be 1 or 2 less than your attendees in case people get distracted. I hope this inspires you to host your own bracket party next March!
 
 ## Next Steps
 
